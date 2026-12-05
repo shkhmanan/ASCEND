@@ -1,0 +1,18 @@
+{
+  "id": "./system.html",
+  "name": "ASCEND — THE SYSTEM",
+  "short_name": "THE SYSTEM",
+  "start_url": "./system.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d16",
+  "theme_color": "#080d16",
+  "icons": [
+    {
+      "src": "system-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
