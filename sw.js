@@ -1,4 +1,4 @@
-const CACHE='ascend-v3.61';
+const CACHE='ascend-v3.62';
 const ASSETS=['./','./index.html','./manifest.json','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);
